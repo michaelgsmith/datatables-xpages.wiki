@@ -18,7 +18,7 @@
             </td>
             <td valign="top">
                 <p>
-                    Description
+                    <b>Description</b>
                 </p>
             </td>
         </tr>

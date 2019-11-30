@@ -8,12 +8,12 @@
         <tr>
             <td width="162" valign="top">
                 <p>
-                    Property
+                    <b>Property</b>
                 </p>
             </td>
             <td width="126" valign="top">
                 <p>
-                    Type
+                    <b>Type</b>
                 </p>
             </td>
             <td valign="top">
@@ -84,17 +84,17 @@
         <tr>
             <td width="162" valign="top">
                 <p>
-                    Property
+                    <b>Property</b>
                 </p>
             </td>
             <td width="126" valign="top">
                 <p>
-                    Type
+                    <b>Type</b>
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    Description
+                    <b>Description</b>
                 </p>
             </td>
         </tr>

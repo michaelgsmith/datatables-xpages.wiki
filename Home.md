@@ -9,7 +9,7 @@
     * Separate logic and data 
     * Minimize view creation - no more single-use views! 
 
-### datatables-xpages
+### Custom Control Properties
 
 <h4>
     Required Properties

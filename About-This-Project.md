@@ -1,4 +1,4 @@
-# A Flexible View Control
+### A Flexible View Control
 * A re-usable custom control and companion libraries that can be dropped into ANY XPage application
 * Built on jQuery and DataTables 
 * Extremely versatile and configurable

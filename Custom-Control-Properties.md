@@ -76,9 +76,9 @@
         </tr>
     </tbody>
 </table>
-<p>
+<h2>
     Data Properties
-</p>
+</h2>
 <table border="1" cellspacing="0" cellpadding="0">
     <tbody>
         <tr>
@@ -219,9 +219,9 @@
         </tr>
     </tbody>
 </table>
-<p>
+<h2>
     Properties that affect the DataTable appearance
-</p>
+</h2>
 <table border="1" cellspacing="0" cellpadding="0">
     <tbody>
         <tr>
@@ -545,9 +545,9 @@
         </tr>
     </tbody>
 </table>
-<p>
+<h2>
     Events
-</p>
+</h2>
 <table border="1" cellspacing="0" cellpadding="0">
     <tbody>
         <tr>

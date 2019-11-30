@@ -9,6 +9,12 @@
     * Separate logic and data 
     * Minimize view creation - no more single-use views! 
 
+### Getting Started
+* Copy the assets into your application
+* Load the adminConfig.xsp to define some basic information that the view control needs to work properly
+* Create your first view definition
+
+
 ### Custom Control Properties
 
 <h4>

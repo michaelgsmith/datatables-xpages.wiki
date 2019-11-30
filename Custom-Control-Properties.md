@@ -1,8 +1,8 @@
 # datatables-xpages
 
-<p>
+<h2>
     Required Properties
-</p>
+</h2>
 <table border="1" cellspacing="0" cellpadding="0" style="width:100%">
     <tbody>
         <tr>

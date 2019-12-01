@@ -1,5 +1,5 @@
 ### A Flexible View Control
-* A re-usable custom control and companion libraries that can be dropped into ANY XPage application
+* A re-usable custom control and companion libraries that can be dropped into ANY Domino XPage application
 * Built on jQuery and DataTables 
 * Extremely versatile and configurable
 * Born out of frustration with the out-of-the-box tools in XPages.

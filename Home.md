@@ -40,6 +40,7 @@ This is the flexible view control
 </td>
 </tr>
 </table>
+
 ### Custom Control Properties
 
 <h4>

@@ -25,7 +25,7 @@
                     <b>Asset</b>
                 </p>
             </td>
-            <td valign="top">
+            <td valign="top" style="width:auto">
                 <p>
                     <b>Description</b>
                 </p>

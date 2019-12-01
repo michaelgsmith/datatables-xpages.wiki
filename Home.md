@@ -9,12 +9,12 @@
     * Separate logic and data 
     * Minimize view creation - no more single-use views! 
 
-### How does it work?
-
 ### Getting Started
 * Copy the assets into your application
 * Load the adminConfig.xsp to define some basic information that the view control needs to work properly
 * Create your first view definition
+* Add the ccRestView custom control to an XPage
+* Configure the ccRestView custom control to point to your view definition
 
 ### Project Assets
 <table border="1" cellspacing="0" cellpadding="0" width="100%">

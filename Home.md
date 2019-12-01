@@ -10,11 +10,11 @@
     * Minimize view creation - no more single-use views! 
 
 ### Getting Started
-1. * Copy the assets into your application
-1. * Load the adminConfig.xsp to define some basic information that the view control needs to work properly
-1. * Create your first view definition
-1. * Add the ccRestView custom control to an XPage
-1. * Configure the ccRestView custom control to point to your view definition
+1. Copy the assets into your application
+1. Load the adminConfig.xsp to define some basic information that the view control needs to work properly
+1. Create your first view definition
+1. Add the ccRestView custom control to an XPage
+1. Configure the ccRestView custom control to point to your view definition
 
 ### Project Assets
 <table border="1" cellspacing="0" cellpadding="0" width="100%">

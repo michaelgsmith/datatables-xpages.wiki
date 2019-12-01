@@ -9,12 +9,37 @@
     * Separate logic and data 
     * Minimize view creation - no more single-use views! 
 
+### How does it work?
+
 ### Getting Started
 * Copy the assets into your application
 * Load the adminConfig.xsp to define some basic information that the view control needs to work properly
 * Create your first view definition
 
-
+### Project Assets
+<table border="1" cellspacing="0" cellpadding="0" style="width:100%">
+    <tbody>
+        <tr>
+            <td width="162" valign="top">
+                <p>
+                    <b>Asset</b>
+                </p>
+            </td>
+            <td width="126" valign="top">
+                <p>
+                    <b>Description</b>
+                </p>
+            </td>
+       </tr>
+<tr>
+<td>
+ccRestView
+</td>
+<td>
+This is the flexible view control 
+</td>
+</tr>
+</table>
 ### Custom Control Properties
 
 <h4>

@@ -133,7 +133,43 @@ ccRestView.theme
 </td>
 <td>theme</td>
 <td>
-Defines assets to be loaded at runtime that are contained in the project as well as links to CDN resources (jQuery, DataTables)
+Defines assets (js, css, etc.) to be loaded at runtime that are contained in the project or linked to from CDN resources (jQuery, DataTables)
+</td>
+</tr>
+<tr>
+<td>
+adminViewDefinition
+</td>
+<td>form</td>
+<td>
+Underlying form associated with View Definition docs.
+</td>
+</tr>
+<tr>
+<td>
+Admin\View Definitions
+</td>
+<td>View</td>
+<td>
+Underlying view associated with View Definition docs.
+</td>
+</tr>
+<tr>
+<td>
+configDocument
+</td>
+<td>form</td>
+<td>
+Underlying form associated with the config document.
+</td>
+</tr>
+<tr>
+<td>
+vwConfig
+</td>
+<td>View</td>
+<td>
+Underlying view associated with adminConfig document.
 </td>
 </tr>
 </tbody>

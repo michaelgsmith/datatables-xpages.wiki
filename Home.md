@@ -39,6 +39,31 @@ ccRestView
 This is the flexible view control 
 </td>
 </tr>
+<tr>
+<td>
+adminConfig.xsp
+</td>
+<td>
+This XPage is used to setup some basic configuration information.  The data is stored in a Notes document. 
+</td>
+</tr>
+</tr>
+<tr>
+<td>
+adminViewDefinitionDoc.xsp
+</td>
+<td>
+The XPage used to create View Definitions.  Each View Definition is stored in a Notes document. 
+</td>
+</tr>
+<tr>
+<td>
+adminViewDefinitions.xsp
+</td>
+<td>
+The XPage used to display View Definitions.  <b>Note:</b>This XPage uses the Flexible View Control!. 
+</td>
+</tr>
 </tbody>
 </table>
 

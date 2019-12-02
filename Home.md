@@ -22,7 +22,12 @@
         <tr>
             <td width="200" valign="top">
                 <p>
-                    <b>XPages</b>
+                    <b>File</b>
+                </p>
+            </td>
+<td width="100" valign="top">
+                <p>
+                    <b>Type</b>
                 </p>
             </td>
             <td valign="top" width="600">
@@ -35,6 +40,7 @@
 <td>
 ccRestView
 </td>
+<td>Custom Control</td>
 <td>
 This is the flexible view control 
 </td>
@@ -43,6 +49,7 @@ This is the flexible view control
 <td>
 adminConfig.xsp
 </td>
+<td>XPage</td>
 <td>
 This XPage is used to setup some basic configuration information.  The data is stored in a Notes document. 
 </td>
@@ -52,6 +59,7 @@ This XPage is used to setup some basic configuration information.  The data is s
 <td>
 adminViewDefinitionDoc.xsp
 </td>
+<td>XPage</td>
 <td>
 The XPage used to create View Definitions.  Each View Definition is stored in a Notes document. 
 </td>
@@ -60,6 +68,7 @@ The XPage used to create View Definitions.  Each View Definition is stored in a 
 <td>
 adminViewDefinitions.xsp
 </td>
+<td>XPage</td>
 <td>
 The XPage used to display View Definitions.  <b>Note:</b>This XPage uses the Flexible View Control!. 
 </td>
@@ -68,26 +77,16 @@ The XPage used to display View Definitions.  <b>Note:</b>This XPage uses the Fle
 <td>
 restServices.xsp
 </td>
+<td>XPage</td>
 <td>
 Default XPage where Rest Services are located.   
 </td>
 </tr>
-<tr>
-            <td width="200" valign="top">
-                <p>
-                    <b>Script Libraries</b>
-                </p>
-            </td>
-            <td valign="top" width="600">
-                <p>
-                    <b>Description</b>
-                </p>
-            </td>
-       </tr>
-<tr>
 <td>
 csjsCCRestView.js
 </td>
+
+<td>script</td>
 <td>
 Client side JavaScript library   
 </td>
@@ -104,6 +103,7 @@ Server side JavaScript library
 <td>
 disable_amd.js
 </td>
+<td>script</td>
 <td>
 Client side script to turn off AMD to allow scripts that use AMD (for example the DataTables source js) to load without issue.  Otherwise AMD needs to be disabled directly in the source script.  This file is utilized in the project theme.
 </td>
@@ -112,6 +112,7 @@ Client side script to turn off AMD to allow scripts that use AMD (for example th
 <td>
 enable_amd.js
 </td>
+<td>script</td>
 <td>
 Client side script to turn off AMD back on after scripts that utilize AMD are loaded.  This file is utilized in the project theme.
 </td>

@@ -18,7 +18,7 @@
 
 ### Project Assets
 <table border="1" cellspacing="0" cellpadding="0" width="100%">
-    <tbody>
+
         <tr>
             <td width="25%" valign="top">
                 <p>

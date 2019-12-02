@@ -1,1 +1,0 @@
-Start by moving all of the assets into your application

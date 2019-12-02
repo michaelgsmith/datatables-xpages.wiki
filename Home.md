@@ -64,6 +64,14 @@ adminViewDefinitions.xsp
 The XPage used to display View Definitions.  <b>Note:</b>This XPage uses the Flexible View Control!. 
 </td>
 </tr>
+<tr>
+<td>
+restServices.xsp
+</td>
+<td>
+Default XPage where Rest Services are located.   
+</td>
+</tr>
 </tbody>
 </table>
 

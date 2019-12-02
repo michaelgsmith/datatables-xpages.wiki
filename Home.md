@@ -20,12 +20,12 @@
 <table border="1" cellspacing="0" cellpadding="0" width="100%">
 <tbody>
         <tr>
-            <td width="25%" valign="top">
+            <td width="200" valign="top">
                 <p>
                     <b>Asset</b>
                 </p>
             </td>
-            <td valign="top" width="75%">
+            <td valign="top" width="600">
                 <p>
                     <b>Description</b>
                 </p>

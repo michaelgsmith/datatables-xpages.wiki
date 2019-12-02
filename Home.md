@@ -118,6 +118,24 @@ enable_amd.js
 Client side script to turn off AMD back on after scripts that utilize AMD are loaded.  This file is utilized in the project theme.
 </td>
 </tr>
+<tr>
+<td>
+ccRestView.css
+</td>
+<td>stylesheet</td>
+<td>
+Client side script to turn off AMD back on after scripts that utilize AMD are loaded.  This file is utilized in the project theme.
+</td>
+</tr>
+<tr>
+<td>
+ccRestView.theme
+</td>
+<td>theme</td>
+<td>
+Defines assets to be loaded at runtime that are contained in the project as well as links to CDN resources (jQuery, DataTables)
+</td>
+</tr>
 </tbody>
 </table>
 

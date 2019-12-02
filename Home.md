@@ -95,6 +95,7 @@ Client side JavaScript library
 <td>
 ssjsCCRestView.js
 </td>
+<td>script</td>
 <td>
 Server side JavaScript library   
 </td>

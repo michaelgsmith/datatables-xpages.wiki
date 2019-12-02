@@ -22,7 +22,7 @@
         <tr>
             <td width="200" valign="top">
                 <p>
-                    <b>Asset</b>
+                    <b>XPages</b>
                 </p>
             </td>
             <td valign="top" width="600">
@@ -70,6 +70,50 @@ restServices.xsp
 </td>
 <td>
 Default XPage where Rest Services are located.   
+</td>
+</tr>
+<tr>
+            <td width="200" valign="top">
+                <p>
+                    <b>Script Libraries</b>
+                </p>
+            </td>
+            <td valign="top" width="600">
+                <p>
+                    <b>Description</b>
+                </p>
+            </td>
+       </tr>
+<tr>
+<td>
+csjsCCRestView.js
+</td>
+<td>
+Client side JavaScript library   
+</td>
+</tr>
+<tr>
+<td>
+ssjsCCRestView.js
+</td>
+<td>
+Server side JavaScript library   
+</td>
+</tr>
+<tr>
+<td>
+disable_amd.js
+</td>
+<td>
+Client side script to turn off AMD to allow scripts that use AMD (for example the DataTables source js) to load without issue.  Otherwise AMD needs to be disabled directly in the source script.  This file is utilized in the project theme.
+</td>
+</tr>
+<tr>
+<td>
+enable_amd.js
+</td>
+<td>
+Client side script to turn off AMD back on after scripts that utilize AMD are loaded.  This file is utilized in the project theme.
 </td>
 </tr>
 </tbody>

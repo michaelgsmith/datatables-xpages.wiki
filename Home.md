@@ -725,9 +725,7 @@ This is the flexible view control
         </tr>
     </tbody>
 </table>
-<style>
-tbody {width:100%}
-</style>
+
 
 
 

@@ -11,7 +11,7 @@
 
 ### How It Works - View Definitions
 * View Definitions are the 'wiring' for the Flexible View Control
-* They are stored as Lotus Notes Documents and act as the View to the Flexible View Control
+* They are stored as Lotus Notes Documents and act as the View design for the Flexible View Control
 * One View can be represented many different ways with different sorting, column orders and even categorization
 * The Lotus Notes View simply acts as a table of data served via REST services
 

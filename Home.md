@@ -1,13 +1,19 @@
 ### A Flexible View Control
 * A re-usable custom control and companion libraries that can be dropped into ANY Domino XPage application
-* Built on jQuery and DataTables 
+* Built on jQuery and DataTables, and REST data
 * Extremely versatile and configurable
 * Born out of frustration with the out-of-the-box tools in XPages.
 * Goals: 
     * Streamline view creation and avoid rewriting same code over and over 
     * Move management of views out of the view design element as much as possible
     * Separate logic and data 
-    * Minimize view creation - no more single-use views! 
+    * Minimize view creation - no more single-use views!
+
+### How It Works - View Definitions
+* View Definitions are the 'wiring' for the Flexible View Control
+* They are stored as Lotus Notes Documents and act the View to the Flexible View Control
+* One View can be represented many different ways with different sorting, column orders and even categorization
+* The Lotus Notes View simply acts as a table of data to be served via REST services
 
 ### Getting Started
 1. Copy the assets into your application

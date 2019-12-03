@@ -18,7 +18,7 @@
 
 ### Getting Started
 1. Clone the project into a new On Disk Project (ODP) and import into a new .nsf
-1. Build the project
+1. Build the project in Domino Designer
 1. Load the adminConfig.xsp to define some basic information that the view control needs to work properly
 1. Create your first view definition
 1. Add the ccRestView custom control to an XPage

@@ -8,7 +8,9 @@
     * Move management of views out of the view design element as much as possible
     * Separate logic and data 
     * Minimize view creation - no more single-use views!
-
+<br>
+<img src="https://xpagedotme.files.wordpress.com/2019/12/datatables-xpages-domino-view.jpg" />
+<br>
 ### How It Works - View Definitions
 * View Definitions are the 'wiring' for the Flexible View Control
 * They are stored as Lotus Notes Documents and act as the View design for the Flexible View Control

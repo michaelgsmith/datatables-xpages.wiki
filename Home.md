@@ -18,7 +18,7 @@
 <img src="https://xpagedotme.files.wordpress.com/2019/12/flexible-view-control-how-it-works-page-1.png" />
 
 ### Getting Started
-1. Clone the project into a new On Disk Project (ODP) and import into a new .nsf
+1. Clone the project into a new On Disk Project (ODP) and import into a new .nsf in Domino Designer
    1. Thomas Adrian has a quick and easy guide <a href="http://www.notessidan.se/blogg.nsf/xstart.xsp?post=C5E1282A37AC31EFC1257DCA00353318">here</a> on how to do it
 1. Build the project in Domino Designer
 1. Load the adminConfig.xsp to define some basic information that the view control needs to work properly

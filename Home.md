@@ -14,6 +14,7 @@
 * They are stored as Lotus Notes Documents and act as the View design for the Flexible View Control
 * One View can be represented many different ways with different sorting, column orders and even categorization
 * The Lotus Notes View simply acts as a table of data served via REST services
+
 <img src="https://xpagedotme.files.wordpress.com/2019/12/flexible-view-control-how-it-works-page-1.png" />
 
 ### Getting Started
